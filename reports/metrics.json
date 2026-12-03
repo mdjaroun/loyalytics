@@ -1,0 +1,133 @@
+{
+  "selected_model": "Random Forest",
+  "selection_rule": "highest CV ROC-AUC; simplest model within 0.002 of best",
+  "cv_roc_auc": {
+    "Logistic Regression (no class weights)": 0.8457601742024222,
+    "Logistic Regression": 0.8457842415600775,
+    "Random Forest": 0.8472242862828896,
+    "HistGradientBoosting": 0.8491250951856278
+  },
+  "best_params": {
+    "Logistic Regression (no class weights)": {
+      "C": 0.06789053271698488
+    },
+    "Logistic Regression": {
+      "C": 0.028888383623653185
+    },
+    "Random Forest": {
+      "max_depth": 6,
+      "max_features": 0.25998494949080175,
+      "min_samples_leaf": 13,
+      "n_estimators": 237
+    },
+    "HistGradientBoosting": {
+      "l2_regularization": 0.6720930050156112,
+      "learning_rate": 0.08880965698768718,
+      "max_depth": 2,
+      "max_leaf_nodes": 12,
+      "min_samples_leaf": 61
+    }
+  },
+  "xgboost_included": false,
+  "shap_summary_generated": false,
+  "test_metrics_selected_at_f1_threshold": {
+    "threshold": 0.5595287788029026,
+    "accuracy": 0.7750177430801988,
+    "precision": 0.5564356435643565,
+    "recall": 0.7513368983957219,
+    "f1": 0.6393629124004551,
+    "roc_auc": 0.8447066573665039,
+    "brier": 0.1610632043373327
+  },
+  "test_metrics_selected_at_0.5": {
+    "threshold": 0.5,
+    "accuracy": 0.758694109297374,
+    "precision": 0.5301418439716312,
+    "recall": 0.7994652406417112,
+    "f1": 0.6375266524520256,
+    "roc_auc": 0.8447066573665039,
+    "brier": 0.1610632043373327
+  },
+  "risk_bands_test": [
+    {
+      "band": "Low",
+      "customers": 618,
+      "share_of_customers": 0.43860894251242016,
+      "observed_churn_rate": 0.05339805825242718
+    },
+    {
+      "band": "Medium",
+      "customers": 325,
+      "share_of_customers": 0.23066004258339248,
+      "observed_churn_rate": 0.23384615384615384
+    },
+    {
+      "band": "High",
+      "customers": 466,
+      "share_of_customers": 0.3307310149041874,
+      "observed_churn_rate": 0.5686695278969958
+    }
+  ],
+  "business_analysis": {
+    "assumptions": {
+      "retention_offer_cost": 50.0,
+      "customer_lifetime_value": 600.0,
+      "retention_success_rate": 0.3
+    },
+    "note": "Illustrative assumptions, not measured values.",
+    "cost_threshold": 0.48999999999999994,
+    "net_benefit_test_at_cost_threshold": 25320.0,
+    "net_benefit_test_at_f1_threshold": 25330.0,
+    "net_benefit_test_contact_everyone": -3130.0,
+    "net_benefit_test_contact_nobody": 0.0
+  },
+  "top_features_permutation": [
+    {
+      "feature": "Contract",
+      "importance_mean": 0.10192590870340226,
+      "importance_std": 0.007155153006780599
+    },
+    {
+      "feature": "tenure",
+      "importance_mean": 0.03688134542354489,
+      "importance_std": 0.0030162264245439468
+    },
+    {
+      "feature": "InternetService",
+      "importance_mean": 0.01705133173163855,
+      "importance_std": 0.004721791316329931
+    },
+    {
+      "feature": "TotalCharges",
+      "importance_mean": 0.008641788731302735,
+      "importance_std": 0.0013450041083540023
+    },
+    {
+      "feature": "OnlineSecurity",
+      "importance_mean": 0.005525459195535887,
+      "importance_std": 0.001798019592548683
+    },
+    {
+      "feature": "TechSupport",
+      "importance_mean": 0.003049161693662894,
+      "importance_std": 0.00150615092182809
+    },
+    {
+      "feature": "PaymentMethod",
+      "importance_mean": 0.0018075899661577077,
+      "importance_std": 0.0005788348308720222
+    },
+    {
+      "feature": "MonthlyCharges",
+      "importance_mean": 0.0017170425482445294,
+      "importance_std": 0.0019459279836536235
+    }
+  ],
+  "environment": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  },
+  "quick_mode": false
+}

@@ -1,0 +1,11 @@
+segment,customers,churned,churn_rate
+InternetService=Fiber optic & TenureBand=0-12 mo,923,645,0.6988082340195017
+TenureBand=0-12 mo & PaymentMethod=Electronic check,978,606,0.6196319018404908
+Contract=Month-to-month & InternetService=Fiber optic,2128,1162,0.5460526315789473
+Contract=Month-to-month & PaymentMethod=Electronic check,1850,994,0.5372972972972972
+InternetService=Fiber optic & PaymentMethod=Electronic check,1595,849,0.5322884012539185
+Contract=Month-to-month & TenureBand=0-12 mo,1994,1024,0.5135406218655968
+InternetService=Fiber optic & TenureBand=13-24 mo,449,219,0.48775055679287305
+TenureBand=13-24 mo & PaymentMethod=Electronic check,380,184,0.4842105263157895
+TenureBand=0-12 mo & PaymentMethod=Bank transfer (automatic),229,103,0.4497816593886463
+InternetService=Fiber optic & PaymentMethod=Mailed check,258,110,0.4263565891472868

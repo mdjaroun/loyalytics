@@ -1,0 +1,415 @@
+{
+ "n_customers": 7043,
+ "overall_churn_rate": 0.2653698707936959,
+ "features": {
+  "gender": [
+   {
+    "value": "Female",
+    "customers": 3488,
+    "churned": 939,
+    "churn_rate": 0.26920871559633025
+   },
+   {
+    "value": "Male",
+    "customers": 3555,
+    "churned": 930,
+    "churn_rate": 0.2616033755274262
+   }
+  ],
+  "SeniorCitizen": [
+   {
+    "value": "No",
+    "customers": 5901,
+    "churned": 1393,
+    "churn_rate": 0.23606168446026096
+   },
+   {
+    "value": "Yes",
+    "customers": 1142,
+    "churned": 476,
+    "churn_rate": 0.4168126094570928
+   }
+  ],
+  "Partner": [
+   {
+    "value": "No",
+    "customers": 3641,
+    "churned": 1200,
+    "churn_rate": 0.32957978577313923
+   },
+   {
+    "value": "Yes",
+    "customers": 3402,
+    "churned": 669,
+    "churn_rate": 0.1966490299823633
+   }
+  ],
+  "Dependents": [
+   {
+    "value": "No",
+    "customers": 4933,
+    "churned": 1543,
+    "churn_rate": 0.3127914048246503
+   },
+   {
+    "value": "Yes",
+    "customers": 2110,
+    "churned": 326,
+    "churn_rate": 0.15450236966824646
+   }
+  ],
+  "PhoneService": [
+   {
+    "value": "No",
+    "customers": 682,
+    "churned": 170,
+    "churn_rate": 0.24926686217008798
+   },
+   {
+    "value": "Yes",
+    "customers": 6361,
+    "churned": 1699,
+    "churn_rate": 0.2670963684955196
+   }
+  ],
+  "MultipleLines": [
+   {
+    "value": "No",
+    "customers": 3390,
+    "churned": 849,
+    "churn_rate": 0.2504424778761062
+   },
+   {
+    "value": "No phone service",
+    "customers": 682,
+    "churned": 170,
+    "churn_rate": 0.24926686217008798
+   },
+   {
+    "value": "Yes",
+    "customers": 2971,
+    "churned": 850,
+    "churn_rate": 0.286098956580276
+   }
+  ],
+  "InternetService": [
+   {
+    "value": "DSL",
+    "customers": 2421,
+    "churned": 459,
+    "churn_rate": 0.1895910780669145
+   },
+   {
+    "value": "Fiber optic",
+    "customers": 3096,
+    "churned": 1297,
+    "churn_rate": 0.4189276485788114
+   },
+   {
+    "value": "No",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 0.07404980340760157
+   }
+  ],
+  "OnlineSecurity": [
+   {
+    "value": "No",
+    "customers": 3498,
+    "churned": 1461,
+    "churn_rate": 0.4176672384219554
+   },
+   {
+    "value": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 0.07404980340760157
+   },
+   {
+    "value": "Yes",
+    "customers": 2019,
+    "churned": 295,
+    "churn_rate": 0.14611193660227836
+   }
+  ],
+  "OnlineBackup": [
+   {
+    "value": "No",
+    "customers": 3088,
+    "churned": 1233,
+    "churn_rate": 0.39928756476683935
+   },
+   {
+    "value": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 0.07404980340760157
+   },
+   {
+    "value": "Yes",
+    "customers": 2429,
+    "churned": 523,
+    "churn_rate": 0.21531494442157267
+   }
+  ],
+  "DeviceProtection": [
+   {
+    "value": "No",
+    "customers": 3095,
+    "churned": 1211,
+    "churn_rate": 0.3912762520193861
+   },
+   {
+    "value": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 0.07404980340760157
+   },
+   {
+    "value": "Yes",
+    "customers": 2422,
+    "churned": 545,
+    "churn_rate": 0.2250206440957886
+   }
+  ],
+  "TechSupport": [
+   {
+    "value": "No",
+    "customers": 3473,
+    "churned": 1446,
+    "churn_rate": 0.4163547365390153
+   },
+   {
+    "value": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 0.07404980340760157
+   },
+   {
+    "value": "Yes",
+    "customers": 2044,
+    "churned": 310,
+    "churn_rate": 0.15166340508806261
+   }
+  ],
+  "StreamingTV": [
+   {
+    "value": "No",
+    "customers": 2810,
+    "churned": 942,
+    "churn_rate": 0.33523131672597867
+   },
+   {
+    "value": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 0.07404980340760157
+   },
+   {
+    "value": "Yes",
+    "customers": 2707,
+    "churned": 814,
+    "churn_rate": 0.30070188400443293
+   }
+  ],
+  "StreamingMovies": [
+   {
+    "value": "No",
+    "customers": 2785,
+    "churned": 938,
+    "churn_rate": 0.33680430879712747
+   },
+   {
+    "value": "No internet service",
+    "customers": 1526,
+    "churned": 113,
+    "churn_rate": 0.07404980340760157
+   },
+   {
+    "value": "Yes",
+    "customers": 2732,
+    "churned": 818,
+    "churn_rate": 0.29941434846266474
+   }
+  ],
+  "Contract": [
+   {
+    "value": "Month-to-month",
+    "customers": 3875,
+    "churned": 1655,
+    "churn_rate": 0.4270967741935484
+   },
+   {
+    "value": "One year",
+    "customers": 1473,
+    "churned": 166,
+    "churn_rate": 0.11269517990495587
+   },
+   {
+    "value": "Two year",
+    "customers": 1695,
+    "churned": 48,
+    "churn_rate": 0.02831858407079646
+   }
+  ],
+  "PaperlessBilling": [
+   {
+    "value": "No",
+    "customers": 2872,
+    "churned": 469,
+    "churn_rate": 0.1633008356545961
+   },
+   {
+    "value": "Yes",
+    "customers": 4171,
+    "churned": 1400,
+    "churn_rate": 0.33565092304003835
+   }
+  ],
+  "PaymentMethod": [
+   {
+    "value": "Bank transfer (automatic)",
+    "customers": 1544,
+    "churned": 258,
+    "churn_rate": 0.16709844559585493
+   },
+   {
+    "value": "Credit card (automatic)",
+    "customers": 1522,
+    "churned": 232,
+    "churn_rate": 0.15243101182654403
+   },
+   {
+    "value": "Electronic check",
+    "customers": 2365,
+    "churned": 1071,
+    "churn_rate": 0.4528541226215645
+   },
+   {
+    "value": "Mailed check",
+    "customers": 1612,
+    "churned": 308,
+    "churn_rate": 0.19106699751861042
+   }
+  ],
+  "TenureBand": [
+   {
+    "value": "0-12 mo",
+    "customers": 2186,
+    "churned": 1037,
+    "churn_rate": 0.47438243366880145
+   },
+   {
+    "value": "13-24 mo",
+    "customers": 1024,
+    "churned": 294,
+    "churn_rate": 0.287109375
+   },
+   {
+    "value": "25-48 mo",
+    "customers": 1594,
+    "churned": 325,
+    "churn_rate": 0.2038895859473024
+   },
+   {
+    "value": "49-72 mo",
+    "customers": 2239,
+    "churned": 213,
+    "churn_rate": 0.09513175524787852
+   }
+  ],
+  "ChargeBand": [
+   {
+    "value": "< $35",
+    "customers": 1735,
+    "churned": 189,
+    "churn_rate": 0.10893371757925072
+   },
+   {
+    "value": "$35-70",
+    "customers": 1725,
+    "churned": 413,
+    "churn_rate": 0.23942028985507247
+   },
+   {
+    "value": "$70-90",
+    "customers": 1844,
+    "churned": 697,
+    "churn_rate": 0.3779826464208243
+   },
+   {
+    "value": "> $90",
+    "customers": 1739,
+    "churned": 570,
+    "churn_rate": 0.32777458309373203
+   }
+  ]
+ },
+ "revenue": {
+  "monthly_revenue_total": 456116.6,
+  "monthly_revenue_churned": 139130.85,
+  "share_lost": 0.3050335155528214
+ },
+ "top_segments": [
+  {
+   "segment": "InternetService=Fiber optic & TenureBand=0-12 mo",
+   "customers": 923,
+   "churned": 645,
+   "churn_rate": 0.6988082340195017
+  },
+  {
+   "segment": "TenureBand=0-12 mo & PaymentMethod=Electronic check",
+   "customers": 978,
+   "churned": 606,
+   "churn_rate": 0.6196319018404908
+  },
+  {
+   "segment": "Contract=Month-to-month & InternetService=Fiber optic",
+   "customers": 2128,
+   "churned": 1162,
+   "churn_rate": 0.5460526315789473
+  },
+  {
+   "segment": "Contract=Month-to-month & PaymentMethod=Electronic check",
+   "customers": 1850,
+   "churned": 994,
+   "churn_rate": 0.5372972972972972
+  },
+  {
+   "segment": "InternetService=Fiber optic & PaymentMethod=Electronic check",
+   "customers": 1595,
+   "churned": 849,
+   "churn_rate": 0.5322884012539185
+  },
+  {
+   "segment": "Contract=Month-to-month & TenureBand=0-12 mo",
+   "customers": 1994,
+   "churned": 1024,
+   "churn_rate": 0.5135406218655968
+  },
+  {
+   "segment": "InternetService=Fiber optic & TenureBand=13-24 mo",
+   "customers": 449,
+   "churned": 219,
+   "churn_rate": 0.48775055679287305
+  },
+  {
+   "segment": "TenureBand=13-24 mo & PaymentMethod=Electronic check",
+   "customers": 380,
+   "churned": 184,
+   "churn_rate": 0.4842105263157895
+  },
+  {
+   "segment": "TenureBand=0-12 mo & PaymentMethod=Bank transfer (automatic)",
+   "customers": 229,
+   "churned": 103,
+   "churn_rate": 0.4497816593886463
+  },
+  {
+   "segment": "InternetService=Fiber optic & PaymentMethod=Mailed check",
+   "customers": 258,
+   "churned": 110,
+   "churn_rate": 0.4263565891472868
+  }
+ ]
+}
