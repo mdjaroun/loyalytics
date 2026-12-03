@@ -305,7 +305,6 @@ def main() -> None:
     st.sidebar.title("📉 Loyalytics")
     st.sidebar.caption("Customer churn prediction")
     choice = st.sidebar.radio("Navigate", list(PAGES))
-    st.sidebar.caption("Portfolio project - Telco customer churn")
     try:
         PAGES[choice]()
     except FileNotFoundError as exc:
